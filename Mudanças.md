@@ -1,4 +1,3 @@
-Welcome to the DesafioReactEncontact2021 wiki!
 
 Na usabilidade:
 - Enquanto se está editando o item da Todo, ao tirar o mouse de cima ele perde o modo edição e se perde o texto escrito.
